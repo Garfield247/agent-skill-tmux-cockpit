@@ -24,6 +24,6 @@ description: >-
 
 | 领域模块 | 子手册路径 | 核心覆盖内容 |
 | :--- | :--- | :--- |
-| **三联屏拓扑与窗格职能** | [01_cockpit_topology_and_roles.md](file:///Users/garfield/.gemini/config/skills/tmux-cockpit/references/01_cockpit_topology_and_roles.md) | 赛博三联屏黄金布局、主舱/观测台/用户区三大窗格职能与环境变量 |
-| **调度投射与通知广播** | [02_dispatch_sop_and_notifications.md](file:///Users/garfield/.gemini/config/skills/tmux-cockpit/references/02_dispatch_sop_and_notifications.md) | 宿主感知嗅探、外置投射场景分支、Tmux 原生 Toast 状态栏广播、lazygit 审查舱联动 |
-| **强类型 CLI 中枢与生命周期** | [03_cockpit_cli_and_lifecycle.md](file:///Users/garfield/.gemini/config/skills/tmux-cockpit/references/03_cockpit_cli_and_lifecycle.md) | `scripts/cockpit.py` 强类型命令矩阵 (send/capture/toast/spawn/reap)、工兵舱生命周期 |
+| **三联屏拓扑与窗格职能** | [01_cockpit_topology_and_roles.md](references/01_cockpit_topology_and_roles.md) | 赛博三联屏黄金布局、主舱/观测台/用户区三大窗格职能与环境变量 |
+| **调度投射与通知广播** | [02_dispatch_sop_and_notifications.md](references/02_dispatch_sop_and_notifications.md) | 宿主感知嗅探、外置投射场景分支、Tmux 原生 Toast 状态栏广播、lazygit 审查舱联动 |
+| **强类型 CLI 中枢与生命周期** | [03_cockpit_cli_and_lifecycle.md](references/03_cockpit_cli_and_lifecycle.md) | `scripts/cockpit.py` 强类型命令矩阵 (send/capture/toast/spawn/reap)、工兵舱生命周期 |
